@@ -1,0 +1,8 @@
+.env*
+!.env.example
+node_modules/
+.next/
+AGENTS.md
+Profile.pdf
+Rimjhim Dasgupta.pdf
+rim.jpeg

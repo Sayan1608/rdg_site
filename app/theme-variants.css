@@ -1,0 +1,168 @@
+/* Field Journal: warm editorial paper, evergreen type, and terracotta detail. */
+html[data-theme="field"] { --lime: #d7664e; --bg: #f2efe7; --ink: #27332e; --line: #d8d0c3; }
+html[data-theme="field"] body { background: #f2efe7; color: #27332e; }
+html[data-theme="field"] .nav { border-color: #d8d0c3; }
+html[data-theme="field"] .nav-links { color: #5d6961; }
+html[data-theme="field"] .nav-contact, html[data-theme="field"] .section-kicker, html[data-theme="field"] .period, html[data-theme="field"] .career-marker { color: #bf5844; }
+html[data-theme="field"] .hero h1, html[data-theme="field"] .about h2, html[data-theme="field"] .journey-heading h2, html[data-theme="field"] .portfolio h2 { color: #27332e; }
+html[data-theme="field"] .hero h1 em, html[data-theme="field"] .hero h1 span, html[data-theme="field"] .about h2 span, html[data-theme="field"] .journey-heading h2 span, html[data-theme="field"] .portfolio h2 em { color: #bf5844; }
+html[data-theme="field"] .eyebrow, html[data-theme="field"] .hero-intro, html[data-theme="field"] .about-columns p, html[data-theme="field"] .journey-heading > p, html[data-theme="field"] .career-main > p, html[data-theme="field"] .portfolio-copy > p { color: #59675e; }
+html[data-theme="field"] .text-link { color: #33493f; }
+html[data-theme="field"] .button-bright { background: #bf5844; color: #fff9f0; }
+html[data-theme="field"] .button-bright:hover { background: #a84837; }
+html[data-theme="field"] .about, html[data-theme="field"] .twin-section { background: #e8e2d6; border-color: #d8d0c3; color: #27332e; }
+html[data-theme="field"] .principles { border-color: #d1c9bb; }
+html[data-theme="field"] .principles b { color: #bf5844; }
+html[data-theme="field"] .principles span, html[data-theme="field"] .career-main h4 { color: #3f5348; }
+html[data-theme="field"] .timeline, html[data-theme="field"] .career-card { border-color: #d8d0c3; }
+html[data-theme="field"] .location { color: #6d786f; }
+html[data-theme="field"] .tags span { color: #48584d; border-color: #d0c8ba; }
+html[data-theme="field"] .expertise { background: #27332e; border-color: #465148; color: #f7f4ec; }
+html[data-theme="field"] .expertise h2, html[data-theme="field"] .footer h2 { color: #f7f4ec; }
+html[data-theme="field"] .expertise-note { color: #c4cbbf; }
+html[data-theme="field"] .skill-list, html[data-theme="field"] .skill { border-color: #4a554b; }
+html[data-theme="field"] .skill b { color: #f0eee5; }
+html[data-theme="field"] .skill .arrow { color: #e18b76; }
+html[data-theme="field"] .portfolio-card { background: #faf8f2; border-color: #d8d0c3; }
+html[data-theme="field"] .portfolio-visual { background: radial-gradient(ellipse at 50% 52%,#805744,#27332e 64%); }
+html[data-theme="field"] .portfolio-ring { border-color: #e18b7655; }
+html[data-theme="field"] .portfolio-cross { color: #f09278; }
+html[data-theme="field"] .visual-caption { color: #f0e4d3; }
+html[data-theme="field"] .pill { color: #a84837; border-color: #db9c8c; background: #fbf2ed; }
+html[data-theme="field"] .button-outline { border-color: #bf5844; color: #a84837; }
+html[data-theme="field"] .footer { background: #27332e; color: #f7f4ec; }
+html[data-theme="field"] .footer .section-kicker, html[data-theme="field"] .footer h2 em { color: #e18b76; }
+html[data-theme="field"] .footer-cta { border-color: #617064; color: #f7f4ec; }
+html[data-theme="field"] .footer-bottom { border-color: #4a584d; }
+html[data-theme="field"] .footer-bottom .wordmark span, html[data-theme="field"] .footer-links { color: #e18b76; }
+html[data-theme="field"] .footer-bottom > span { color: #c0c9bd; }
+html[data-theme="field"] .twin-intro h2 { color: #27332e; }
+html[data-theme="field"] .twin-intro h2 em, html[data-theme="field"] .twin-status-dot { color: #bf5844; }
+html[data-theme="field"] .twin-intro > p:not(.twin-note), html[data-theme="field"] .twin-note { color: #59675e; }
+html[data-theme="field"] .twin-chat-card { background: #faf8f2; border-color: #d8d0c3; }
+html[data-theme="field"] .twin-chat-head { border-color: #e2dccf; }
+html[data-theme="field"] .twin-chat-head b { color: #27332e; }
+html[data-theme="field"] .assistant-message p { background: #eee8dd; color: #3b5147; }
+html[data-theme="field"] .user-message p, html[data-theme="field"] .twin-form button { background: #bf5844; color: #fff9f0; }
+html[data-theme="field"] .twin-form { border-color: #d1c9bb; background: #fffdf8; }
+html[data-theme="field"] .twin-form input { color: #27332e; }
+html[data-theme="field"] .twin-suggestions button { border-color: #d8d0c3; color: #48584d; }
+html[data-theme="field"] .twin-suggestions button:hover { background: #f5efe5; border-color: #bf5844; }
+html[data-theme="field"] .twin-suggestions button span, html[data-theme="field"] .twin-avatar span { color: #e18b76; }
+html[data-theme="field"] .twin-status-dot, html[data-theme="field"] .twin-live i, html[data-theme="field"] .typing-indicator i { background: #bf5844; }
+html[data-theme="field"] .twin-chat-foot { color: #7b8177; }
+html[data-theme="field"] .field-theme-type { font-family: Georgia,serif; }
+html[data-theme="field"] .hero h1, html[data-theme="field"] .about h2, html[data-theme="field"] .journey-heading h2, html[data-theme="field"] .expertise h2, html[data-theme="field"] .portfolio h2, html[data-theme="field"] .footer h2, html[data-theme="field"] .twin-intro h2 { font-family: Georgia,"Times New Roman",serif; letter-spacing: -.055em; }
+
+/* After Hours Lab: midnight indigo with electric lavender and teal glints. */
+html[data-theme="afterhours"] { --lime: #a594ff; --bg: #111322; --ink: #f2f1fa; --line: #34364e; }
+html[data-theme="afterhours"] body { background: #111322; color: #f2f1fa; }
+html[data-theme="afterhours"] .nav { border-color: #34364e; }
+html[data-theme="afterhours"] .nav-links { color: #c1c1d4; }
+html[data-theme="afterhours"] .nav-contact, html[data-theme="afterhours"] .section-kicker, html[data-theme="afterhours"] .period, html[data-theme="afterhours"] .career-marker { color: #b2a5ff; }
+html[data-theme="afterhours"] .hero h1, html[data-theme="afterhours"] .about h2, html[data-theme="afterhours"] .journey-heading h2, html[data-theme="afterhours"] .portfolio h2 { color: #f2f1fa; }
+html[data-theme="afterhours"] .hero h1 em, html[data-theme="afterhours"] .hero h1 span, html[data-theme="afterhours"] .about h2 span, html[data-theme="afterhours"] .journey-heading h2 span, html[data-theme="afterhours"] .portfolio h2 em { color: #b2a5ff; }
+html[data-theme="afterhours"] .eyebrow, html[data-theme="afterhours"] .hero-intro, html[data-theme="afterhours"] .about-columns p, html[data-theme="afterhours"] .journey-heading > p, html[data-theme="afterhours"] .career-main > p, html[data-theme="afterhours"] .portfolio-copy > p { color: #b8b8cc; }
+html[data-theme="afterhours"] .text-link { color: #e4e1fa; }
+html[data-theme="afterhours"] .button-bright { background: #a594ff; color: #111322; }
+html[data-theme="afterhours"] .button-bright:hover { background: #beb3ff; }
+html[data-theme="afterhours"] .art-grid { opacity: .16; }
+html[data-theme="afterhours"] .art-orbit { border-color: #a594ff3d; }
+html[data-theme="afterhours"] .orbit-two { border-color: #e4e1fa1c; }
+html[data-theme="afterhours"] .about, html[data-theme="afterhours"] .twin-section { background: #191a2d; border-color: #34364e; color: #f2f1fa; }
+html[data-theme="afterhours"] .principles { border-color: #35374f; }
+html[data-theme="afterhours"] .principles b { color: #b2a5ff; }
+html[data-theme="afterhours"] .principles span, html[data-theme="afterhours"] .career-main h4 { color: #d7d5e7; }
+html[data-theme="afterhours"] .timeline, html[data-theme="afterhours"] .career-card { border-color: #34364e; }
+html[data-theme="afterhours"] .location { color: #9b9db4; }
+html[data-theme="afterhours"] .tags span { color: #d4d2e3; border-color: #41435b; }
+html[data-theme="afterhours"] .expertise { background: #1b1d31; border-color: #34364e; color: #f2f1fa; }
+html[data-theme="afterhours"] .expertise h2, html[data-theme="afterhours"] .footer h2 { color: #f2f1fa; }
+html[data-theme="afterhours"] .expertise-note { color: #b8b8cc; }
+html[data-theme="afterhours"] .skill-list, html[data-theme="afterhours"] .skill { border-color: #3a3d56; }
+html[data-theme="afterhours"] .skill b { color: #e9e7f5; }
+html[data-theme="afterhours"] .skill .arrow { color: #7dd9dc; }
+html[data-theme="afterhours"] .portfolio-card { background: #191a2d; border-color: #34364e; }
+html[data-theme="afterhours"] .portfolio-visual { background: radial-gradient(ellipse at 50% 52%,#39345f,#111322 65%); }
+html[data-theme="afterhours"] .portfolio-ring { border-color: #b2a5ff55; }
+html[data-theme="afterhours"] .portfolio-cross { color: #b2a5ff; }
+html[data-theme="afterhours"] .visual-caption { color: #d5d0f7; }
+html[data-theme="afterhours"] .pill { color: #c1b7ff; border-color: #625b91; background: #24233a; }
+html[data-theme="afterhours"] .button-outline { border-color: #9b8bf5; color: #c1b7ff; }
+html[data-theme="afterhours"] .footer { background: #191a2d; color: #f2f1fa; }
+html[data-theme="afterhours"] .footer .section-kicker, html[data-theme="afterhours"] .footer h2 em { color: #b2a5ff; }
+html[data-theme="afterhours"] .footer-cta { border-color: #514c76; color: #f2f1fa; }
+html[data-theme="afterhours"] .footer-bottom { border-color: #383a52; }
+html[data-theme="afterhours"] .footer-bottom .wordmark span, html[data-theme="afterhours"] .footer-links { color: #b2a5ff; }
+html[data-theme="afterhours"] .footer-bottom > span { color: #b7b7cb; }
+html[data-theme="afterhours"] .twin-intro h2 { color: #f2f1fa; }
+html[data-theme="afterhours"] .twin-intro h2 em, html[data-theme="afterhours"] .twin-status-dot { color: #b2a5ff; }
+html[data-theme="afterhours"] .twin-intro > p:not(.twin-note), html[data-theme="afterhours"] .twin-note { color: #b8b8cc; }
+html[data-theme="afterhours"] .twin-chat-card { background: #202137; border-color: #393b55; }
+html[data-theme="afterhours"] .twin-chat-head { border-color: #393b55; }
+html[data-theme="afterhours"] .twin-chat-head b { color: #f2f1fa; }
+html[data-theme="afterhours"] .twin-chat-head small, html[data-theme="afterhours"] .twin-live { color: #aaaac0; }
+html[data-theme="afterhours"] .assistant-message p { background: #2b2d45; color: #e1e0ef; }
+html[data-theme="afterhours"] .user-message p, html[data-theme="afterhours"] .twin-form button { background: #a594ff; color: #111322; }
+html[data-theme="afterhours"] .twin-form { border-color: #474963; background: #202137; }
+html[data-theme="afterhours"] .twin-form input { color: #f2f1fa; }
+html[data-theme="afterhours"] .twin-form input::placeholder { color: #9698b1; }
+html[data-theme="afterhours"] .twin-suggestions button { border-color: #41435d; color: #d5d3e5; }
+html[data-theme="afterhours"] .twin-suggestions button:hover { background: #2b2d45; border-color: #a594ff; }
+html[data-theme="afterhours"] .twin-suggestions button span, html[data-theme="afterhours"] .twin-avatar span { color: #b2a5ff; }
+html[data-theme="afterhours"] .twin-status-dot, html[data-theme="afterhours"] .twin-live i, html[data-theme="afterhours"] .typing-indicator i { background: #a594ff; }
+html[data-theme="afterhours"] .twin-chat-foot { color: #9d9eb5; }
+
+/* Modern Botanica: mineral sage, evergreen structure, and warm clay accents. */
+html[data-theme="botanica"] { --lime: #c66c4e; --bg: #e9eee4; --ink: #263b32; --line: #cbd7c8; }
+html[data-theme="botanica"] body { background: #e9eee4; color: #263b32; }
+html[data-theme="botanica"] .nav { border-color: #cbd7c8; }
+html[data-theme="botanica"] .nav-links { color: #566b5c; }
+html[data-theme="botanica"] .nav-contact, html[data-theme="botanica"] .section-kicker, html[data-theme="botanica"] .period, html[data-theme="botanica"] .career-marker { color: #b65e42; }
+html[data-theme="botanica"] .hero h1, html[data-theme="botanica"] .about h2, html[data-theme="botanica"] .journey-heading h2, html[data-theme="botanica"] .portfolio h2 { color: #263b32; }
+html[data-theme="botanica"] .hero h1 em, html[data-theme="botanica"] .hero h1 span, html[data-theme="botanica"] .about h2 span, html[data-theme="botanica"] .journey-heading h2 span, html[data-theme="botanica"] .portfolio h2 em { color: #b65e42; }
+html[data-theme="botanica"] .eyebrow, html[data-theme="botanica"] .hero-intro, html[data-theme="botanica"] .about-columns p, html[data-theme="botanica"] .journey-heading > p, html[data-theme="botanica"] .career-main > p, html[data-theme="botanica"] .portfolio-copy > p { color: #53685a; }
+html[data-theme="botanica"] .text-link { color: #345043; }
+html[data-theme="botanica"] .button-bright { background: #b65e42; color: #f8f7ee; }
+html[data-theme="botanica"] .button-bright:hover { background: #9e4c34; }
+html[data-theme="botanica"] .about, html[data-theme="botanica"] .twin-section { background: #dce6d8; border-color: #cbd7c8; color: #263b32; }
+html[data-theme="botanica"] .principles { border-color: #c3d0c0; }
+html[data-theme="botanica"] .principles b { color: #b65e42; }
+html[data-theme="botanica"] .principles span, html[data-theme="botanica"] .career-main h4 { color: #3e5949; }
+html[data-theme="botanica"] .timeline, html[data-theme="botanica"] .career-card { border-color: #cbd7c8; }
+html[data-theme="botanica"] .location { color: #6b7d6f; }
+html[data-theme="botanica"] .tags span { color: #3e5949; border-color: #c4d1c0; }
+html[data-theme="botanica"] .expertise { background: #263b32; border-color: #41594a; color: #f2f4eb; }
+html[data-theme="botanica"] .expertise h2, html[data-theme="botanica"] .footer h2 { color: #f2f4eb; }
+html[data-theme="botanica"] .expertise-note { color: #c2d0c1; }
+html[data-theme="botanica"] .skill-list, html[data-theme="botanica"] .skill { border-color: #4a6150; }
+html[data-theme="botanica"] .skill b { color: #eef2e7; }
+html[data-theme="botanica"] .skill .arrow { color: #e38d6d; }
+html[data-theme="botanica"] .portfolio-card { background: #f5f7ef; border-color: #cbd7c8; }
+html[data-theme="botanica"] .portfolio-visual { background: radial-gradient(ellipse at 50% 52%,#56745b,#263b32 64%); }
+html[data-theme="botanica"] .portfolio-ring { border-color: #e38d6d58; }
+html[data-theme="botanica"] .portfolio-cross { color: #e99779; }
+html[data-theme="botanica"] .visual-caption { color: #e3ecdf; }
+html[data-theme="botanica"] .pill { color: #9e4c34; border-color: #d6a28e; background: #fbf2ec; }
+html[data-theme="botanica"] .button-outline { border-color: #b65e42; color: #9e4c34; }
+html[data-theme="botanica"] .footer { background: #263b32; color: #f2f4eb; }
+html[data-theme="botanica"] .footer .section-kicker, html[data-theme="botanica"] .footer h2 em { color: #e38d6d; }
+html[data-theme="botanica"] .footer-cta { border-color: #58715e; color: #f2f4eb; }
+html[data-theme="botanica"] .footer-bottom { border-color: #425a49; }
+html[data-theme="botanica"] .footer-bottom .wordmark span, html[data-theme="botanica"] .footer-links { color: #e38d6d; }
+html[data-theme="botanica"] .footer-bottom > span { color: #c1cebf; }
+html[data-theme="botanica"] .twin-intro h2 { color: #263b32; }
+html[data-theme="botanica"] .twin-intro h2 em, html[data-theme="botanica"] .twin-status-dot { color: #b65e42; }
+html[data-theme="botanica"] .twin-intro > p:not(.twin-note), html[data-theme="botanica"] .twin-note { color: #53685a; }
+html[data-theme="botanica"] .twin-chat-card { background: #f5f7ef; border-color: #cbd7c8; }
+html[data-theme="botanica"] .twin-chat-head { border-color: #d8e1d4; }
+html[data-theme="botanica"] .twin-chat-head b { color: #263b32; }
+html[data-theme="botanica"] .assistant-message p { background: #e7eee2; color: #3e5949; }
+html[data-theme="botanica"] .user-message p, html[data-theme="botanica"] .twin-form button { background: #b65e42; color: #f8f7ee; }
+html[data-theme="botanica"] .twin-form { border-color: #c3d0c0; background: #fafbf6; }
+html[data-theme="botanica"] .twin-form input { color: #263b32; }
+html[data-theme="botanica"] .twin-suggestions button { border-color: #cbd7c8; color: #3e5949; }
+html[data-theme="botanica"] .twin-suggestions button:hover { background: #edf2e8; border-color: #b65e42; }
+html[data-theme="botanica"] .twin-suggestions button span, html[data-theme="botanica"] .twin-avatar span { color: #e38d6d; }
+html[data-theme="botanica"] .twin-status-dot, html[data-theme="botanica"] .twin-live i, html[data-theme="botanica"] .typing-indicator i { background: #b65e42; }
+html[data-theme="botanica"] .twin-chat-foot { color: #728173; }
